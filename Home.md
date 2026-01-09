@@ -1,2 +1,1 @@
-# Home
-Welcome to the untitled wiki!
+Welcome to the home page of the untitled wiki!
